@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#Hyperskill
+course-info.yaml
+course-remote-info.yaml
+**/lesson-info.yaml
+**/task-info.yaml
+**/task-remote-info.yaml
+**/task.html
