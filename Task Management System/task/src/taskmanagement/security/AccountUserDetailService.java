@@ -1,6 +1,6 @@
 package taskmanagement.security;
 
-import taskmanagement.model.Account;
+import taskmanagement.model.entity.Account;
 import org.springframework.stereotype.Service;
 import taskmanagement.repository.AccountRepository;
 import org.springframework.security.core.userdetails.UserDetails;

@@ -3,7 +3,9 @@ package taskmanagement.controller;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import taskmanagement.request.AccountRequest;
+import taskmanagement.model.dto.AccountRequest;
+import taskmanagement.model.dto.TaskRequest;
+import taskmanagement.model.dto.TaskResponse;
 import taskmanagement.service.AccountService;
 
 @RestController
@@ -21,12 +23,6 @@ public class AccountController {
             this.accountService.accounts(account);
 
             return ResponseEntity.ok().build();
-    }
-
-    @GetMapping("/api/tasks")
-    @ResponseBody
-    public ResponseEntity<String> tasks(){
-        return ResponseEntity.ok().build();
     }
 
 }
