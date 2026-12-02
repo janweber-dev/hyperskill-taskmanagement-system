@@ -1,6 +1,6 @@
 package taskmanagement.security;
 
-import taskmanagement.model.Account;
+import taskmanagement.model.entity.Account;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 

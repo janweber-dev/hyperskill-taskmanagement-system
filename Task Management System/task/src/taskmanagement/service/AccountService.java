@@ -2,10 +2,10 @@ package taskmanagement.service;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
-import taskmanagement.model.Account;
+import taskmanagement.model.entity.Account;
 import taskmanagement.repository.AccountRepository;
 import taskmanagement.exception.AccountAlreadyExistsException;
-import taskmanagement.request.AccountRequest;
+import taskmanagement.model.dto.AccountRequest;
 import java.util.Locale;
 import java.util.Optional;
 
