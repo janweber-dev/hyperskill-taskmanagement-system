@@ -19,3 +19,7 @@ course-remote-info.yaml
 **/task-info.yaml
 **/task-remote-info.yaml
 **/task.html
+
+#RSA Key
+**/private.pem
+**/public.pem
